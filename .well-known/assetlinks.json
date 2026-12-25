@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "in.sanaenterprises.peredu",
+      "sha256_cert_fingerprints": [
+        "08:31:D8:02:B9:AE:F1:ED:B0:C8:CD:E8:81:70:48:99:4A:F5:98:29:67:90:C2:47:3A:A8:86:AF:20:65:68:25"
+      ]
+    }
+  }
+]
